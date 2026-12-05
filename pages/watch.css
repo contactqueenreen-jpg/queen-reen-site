@@ -1,0 +1,31 @@
+/* Watch pages extend the existing Queen Reen visual system. */
+.watch-heading{max-width:920px;margin:8px auto 32px;text-align:center}
+.watch-heading h1{font:400 clamp(2.5rem,5vw,4.2rem)/1.06 var(--font-heading);letter-spacing:-.025em;margin:0 0 20px}
+.watch-heading>p:last-child{font-size:1rem;line-height:1.65;color:var(--color-text-secondary)}
+.watch-heading .sv-kicker,.watch-product .sv-kicker{font-size:.8rem;line-height:1.6}
+.watch-layout{max-width:1000px;margin:0 auto 50px}
+.watch-player--landscape{aspect-ratio:16/9;border-radius:20px}
+.watch-player--portrait{aspect-ratio:9/16;max-width:380px;margin:auto}
+.watch-player .sv-youtube-load img{object-fit:contain;filter:brightness(.9)}
+.watch-player .sv-youtube-load span{max-width:360px;margin:auto;font-size:.95rem;bottom:24px}
+.watch-player-note{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;font-size:.875rem;line-height:1.6;margin:15px 0 28px;color:var(--color-text-secondary)}
+.watch-player-note a{color:var(--color-royal-purple)}
+.watch-layout--portrait{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:50px;align-items:center}
+.watch-copy{max-width:760px;margin:0 auto;font-size:1rem;line-height:1.8;color:var(--color-text-secondary)}
+.watch-copy .watch-lead{color:var(--color-charcoal);font-size:1.1rem}
+.watch-question{font-family:var(--font-heading);font-size:1.7rem;line-height:1.3;color:var(--color-royal-purple);margin-top:28px}
+.watch-product{border:1px solid #d8c9e2;background:#f4eef8;border-radius:20px;padding:26px;margin:28px 0}
+.watch-product h2{font:400 2rem/1.15 var(--font-heading);margin:0 0 10px}
+.watch-product .sv-shop{display:inline-flex;font-size:.9rem;padding:12px 22px;min-height:48px}
+.watch-product .sv-text-link{display:block;font-size:.875rem}
+.watch-product .watch-disclosure{font-size:.875rem;line-height:1.65}
+.watch-feed-card .thumb{position:relative}
+.watch-feed-card .thumb img{object-fit:cover}
+.watch-card-time{position:absolute;bottom:12px;right:12px;border-radius:20px;background:#241d2bdc;color:#fff;padding:6px 11px;font-size:.8rem}
+.watch-main ~ .site-footer .footer-legal-links{display:flex;flex-wrap:wrap;gap:8px 14px}
+.watch-main ~ .site-footer .footer-legal-links a{margin:0}
+body:has(.watch-feed-card) .footer-legal-links{display:flex;flex-wrap:wrap;gap:8px 14px}
+body:has(.watch-feed-card) .footer-legal-links a{margin:0}
+@media(max-width:700px){.watch-heading{text-align:left;margin:0 0 25px}.watch-layout--portrait{display:block}.watch-layout--portrait .watch-media{max-width:360px;margin:0 auto 24px}.watch-heading h1{font-size:2.7rem}.watch-player .sv-youtube-load span{font-size:.85rem;bottom:12px;padding:11px 12px}.watch-copy .watch-lead{font-size:1rem}.watch-player-note{margin-bottom:24px}.watch-product{padding:22px}.watch-main .sv-back{font-size:.875rem}.watch-main .sv-bottom-note{font-size:.9rem}}
+
+.watch-gift-disclosure{font-size:.9rem;line-height:1.6;border-left:3px solid var(--color-royal-purple);padding:10px 0 10px 16px;color:var(--color-charcoal)}
