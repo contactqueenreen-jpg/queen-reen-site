@@ -1,0 +1,42 @@
+/* Current product picks, using the existing Queen Reen card and type styles. */
+.category-refresh .shop-intro{max-width:760px}
+.category-refresh .product-grid{align-items:stretch}
+.category-refresh .pc-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.category-refresh .product-card{display:flex;flex-direction:column}
+.category-refresh .product-card.is-hidden{display:none}
+.category-refresh .pc-name{font-size:1rem;line-height:1.4}
+.category-refresh .pc-note{font-size:.9rem;line-height:1.65;margin-bottom:18px}
+.category-refresh .shop-btn{font-size:.875rem;line-height:1.5}
+.category-refresh .category-product-photo{display:block;background:var(--color-light-lavender);overflow:hidden}
+.category-refresh .category-product-photo img{display:block;object-fit:cover;object-position:center 38%}
+.category-refresh #shark-vacuum .category-product-photo img{object-position:20% 70%}
+.category-product-actions{margin-top:auto;align-items:flex-start;flex-direction:column;gap:13px}
+.category-refresh .category-shop-button{border-radius:999px;background:var(--color-royal-purple);color:#fff;padding:10px 17px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.category-refresh .category-shop-button:hover{background:#54268e}
+.category-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px}
+.category-section-heading h2,.category-browse-title{font:400 clamp(1.8rem,3vw,2.5rem)/1.15 var(--font-heading);margin:0}
+.category-section-heading>a,.category-more>a{font-size:.95rem;color:var(--color-royal-purple);text-underline-offset:4px}
+.category-featured{padding:8px 0 40px}
+.category-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.category-disclosure{font-size:.875rem;line-height:1.65;color:var(--color-text-secondary);margin:0 0 23px;max-width:85ch}
+.category-disclosure a{color:inherit}
+.category-browse-title{margin:8px 0 23px}
+.category-experiences{padding:5px 0 34px}
+.category-products-title{font:400 2rem/1.2 var(--font-heading);margin:0 0 20px}
+.category-experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.category-experience-card{display:block;text-decoration:none;color:inherit}
+.category-experience-photo{aspect-ratio:16/11;border-radius:22px 22px 10px 22px;background:var(--color-light-lavender);overflow:hidden}
+.category-experience-photo img{width:100%;height:100%;object-fit:cover;object-position:center 32%}
+.category-experience-card h3{font-size:1.05rem;line-height:1.4;margin:15px 0 8px}
+.category-experience-card p{font-size:.9rem;line-height:1.65;color:var(--color-text-secondary);margin:0 0 12px}
+.category-experience-card span{font-size:.9rem;font-weight:600;color:var(--color-royal-purple)}
+.category-experience-card:hover span{text-decoration:underline}
+.category-refresh .routine-band{margin-top:15px}
+.category-refresh .routine-caption a{color:var(--color-royal-purple)}
+.category-more{padding:20px 0 10px;font-size:1rem;line-height:1.7}
+.category-refresh ~ .site-footer .footer-legal-links{display:flex;flex-wrap:wrap;gap:8px 14px}
+.category-refresh ~ .site-footer .footer-legal-links a{margin:0}
+@media(max-width:900px){.category-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-experience-grid{gap:18px}.category-refresh .pc-body{padding:16px}}
+@media(max-width:650px){.category-featured-grid{grid-template-columns:1fr}.category-section-heading{align-items:flex-start;flex-direction:column;gap:10px}.category-experience-grid{grid-template-columns:1fr;gap:28px}.category-experiences{padding:35px 0}.category-experience-photo{aspect-ratio:16/10}.category-featured{padding-bottom:30px}}
+
+@media(max-width:650px){.category-experiences{padding:0 0 30px}.category-experience-grid{gap:20px}.category-experience-card{display:grid;grid-template-columns:100px minmax(0,1fr);column-gap:16px;align-items:start}.category-experience-photo{grid-row:1/4;aspect-ratio:3/4}.category-experience-card h3{margin-top:0;font-size:1rem}.category-experience-card p{font-size:.875rem;line-height:1.5}.category-experience-card span{font-size:.875rem}.category-products-title{font-size:1.85rem}}

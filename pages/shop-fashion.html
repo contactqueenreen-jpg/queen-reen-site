@@ -5,23 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <title>Shop Fashion — Queen Reen</title>
-<meta name="description" content="Pieces I've actually worn and would wear again.">
+<meta name="description" content="Shopping days, real try-ons, and pieces I've worn.">
 <link rel="canonical" href="https://www.queenreen.shop/shop-fashion">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.queenreen.shop/shop-fashion">
 <meta property="og:title" content="Shop Fashion — Queen Reen">
-<meta property="og:description" content="Pieces I've actually worn and would wear again.">
+<meta property="og:description" content="Shopping days, real try-ons, and pieces I've worn.">
 <meta property="og:image" content="https://www.queenreen.shop/media/Queen-Reen-Social-Preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Shop Fashion — Queen Reen">
-<meta name="twitter:description" content="Pieces I've actually worn and would wear again.">
+<meta name="twitter:description" content="Shopping days, real try-ons, and pieces I've worn.">
 <meta name="twitter:image" content="https://www.queenreen.shop/media/Queen-Reen-Social-Preview.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared.css">
+<style>
+.category-watch { padding: 10px 0 42px; }
+.category-watch .section-head { align-items: flex-end; flex-wrap: wrap; }
+.category-watch-intro { max-width: 660px; color: var(--color-text-secondary); font-size: 1rem; line-height: 1.65; margin: 12px 0 24px; }
+.category-watch-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 20px; }
+.category-watch-grid .disc-card { min-width: 0; }
+.category-watch-grid .thumb { aspect-ratio: 4/3; }
+.category-watch-grid .thumb img { object-position: center 38%; }
+.category-watch-grid h3 { font-size: 1rem; }
+.category-watch-grid .watch-summary { color: var(--color-text-secondary); font-size: 1rem; line-height: 1.55; font-weight: 400; letter-spacing: 0; text-transform: none; margin-top: 8px; }
+.category-watch-grid .watch-label { font-size: .875rem; letter-spacing: .025em; }
+.category-watch-grid .type-cover { padding: 26px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(140deg, #f3e6dc, #e7daf1); color: var(--color-charcoal); }
+.category-watch-grid .type-cover span { font-size: .875rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.category-watch-grid .type-cover strong { font-family: var(--font-heading); font-size: clamp(2.1rem, 3.5vw, 3rem); font-weight: 400; line-height: 1.05; max-width: 10ch; }
+.category-product-heading { margin: 0 0 20px; }
+.product-watch-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0; }
+.product-watch-links a { color: var(--color-royal-purple); font-size: .875rem; font-weight: 600; text-underline-offset: 3px; }
+@media (max-width: 900px) { .category-watch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .category-watch-grid { grid-template-columns: 1fr; } .category-watch-grid .type-cover strong { font-size: 3rem; } }
+</style>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -56,9 +76,35 @@
 <div class="wrap" style="padding-top:40px;">
   <div class="shop-intro">
     <h1 class="section-title" style="margin-bottom:14px;">Fashion</h1>
-    <p>Pieces I've actually worn and would wear again.</p>
+    <p>Shopping days, real try-ons, and pieces I've worn.</p>
     <p style="font-size:0.78rem; color:var(--color-text-secondary); margin-top:8px;">Disclosure: I may earn a commission from purchases made through links on this page, at no additional cost to you. My recommendations reflect my honest opinions and experiences. <a href="/affiliate-disclosure" style="color:inherit; text-decoration:underline;">Full disclosure &rarr;</a></p>
   </div>
+
+  <section class="category-watch" id="fashion-videos" aria-labelledby="fashion-videos-title">
+    <div class="section-head"><h2 class="section-title" id="fashion-videos-title">Come shopping with me</h2></div>
+    <p class="category-watch-intro">The fitting-room decisions, the finds that caught my eye, and the moments that make a shopping day fun.</p>
+    <div class="category-watch-grid">
+      <a href="/cotton-on-sister-shopping" target="_blank" rel="noopener" class="disc-card">
+        <div class="thumb type-cover" aria-hidden="true"><span>Cotton On</span><strong>Sister shopping</strong><span>Fitting-room try-on</span></div>
+        <p class="watch-label">2:29 · Watch the video</p>
+        <h3>Shopping with my long-distance sister at Cotton On</h3>
+        <p class="watch-summary">FaceTime, fitting-room picks, and a little sister shopping time.</p>
+      </a>
+      <a href="/tj-maxx-purses-and-jackets" target="_blank" rel="noopener" class="disc-card">
+        <div class="thumb type-cover" aria-hidden="true"><span>T.J. Maxx</span><strong>Purses &amp; jackets</strong><span>Come browse with me</span></div>
+        <p class="watch-label">2:14 · Watch the video</p>
+        <h3>T.J. Maxx purses and jackets</h3>
+        <p class="watch-summary">The purses caught my attention, then I found the jackets. Come browse with me at Concord Mills.</p>
+      </a>
+      <a href="/dsw-shoe-try-on" class="disc-card">
+        <div class="thumb"><img src="media/watch/dsw-shoe-try-on.jpg" alt="A close view of the detailed heels Queen Reen tried at DSW" loading="lazy" decoding="async"></div>
+        <p class="watch-label">4:59 · Watch the full video</p>
+        <h3>DSW: cute shoes, but are they worth the price?</h3>
+        <p class="watch-summary">A closer look at the shoes I tried and my honest reactions to the prices.</p>
+      </a>
+    </div>
+  </section>
+  <h2 class="section-title category-product-heading">Shop the pieces</h2>
 
   <div class="chip-row" data-grid="productGridFashion">
     <button type="button" class="chip active" data-filter="all">All</button>
